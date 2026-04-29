@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QA Engineer Onboarding</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      padding: 1rem 0 2rem;
+    }
+
+    /* Wrap contains the image + all overlay links */
+    .wrap {
+      position: relative;
+      display: inline-block;
+      line-height: 0; /* removes gap under img */
+    }
+
+    .wrap img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Invisible clickable hotspot over each button */
+    .hotspot {
+      position: absolute;
+      cursor: pointer;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.15s;
+    }
+
+    /* Subtle glow on hover so user gets click feedback */
+    .hotspot:hover {
+      background: rgba(255, 255, 255, 0.22);
+      outline: 2px solid rgba(255, 255, 255, 0.55);
+    }
+
+    .hotspot:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <img
+    src="https://leansa-my.sharepoint.com/:i:/r/personal/al_binrayes_lean_sa/Documents/infog7.png?csf=1&web=1&e=sYsAoe"
+    alt="QA Engineer Onboarding roadmap"
+    width="1024"
+  />
+
+  <!--
+    â”€â”€â”€ FIRST STEP â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+    Row 1 buttons  pixel-confirmed: y=30â€“33%, col positions below
+  -->
+
+  <!-- 1. ERP Account â€” green button x=18â€“36%, y=30â€“33% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/erp-system-guide-pJT1Yhq401"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="ERP â€” Guide"
+     style="top:30%;left:18%;width:18%;height:3.5%;"></a>
+
+  <!-- 2. Epic Account â€” purple button x=43â€“61%, y=30â€“33% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/epic-account-creation-guide-943gjMdWc1"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Epic â€” Account Creation Guide"
+     style="top:30%;left:43%;width:18%;height:3.5%;"></a>
+
+  <!-- 3. Jira Access â€” blue button x=69â€“86%, y=30â€“33% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/jira-account-creation-guide-CdTpZoRfCH"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Jira â€” Account Creation Guide"
+     style="top:30%;left:69%;width:17%;height:3.5%;"></a>
+
+  <!--
+    Row 2 buttons  pixel-confirmed: y=49â€“52%
+    Visual snake order: col-left=6 GitLab, col-mid=5 Database, col-right=4 VPN
+  -->
+
+  <!-- 6. GitLab Account â€” orange button x=18â€“35%, y=49â€“52% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/gitlab-account-creation-guide-m8PYsxRE6F"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="GitLab â€” Account Creation Guide"
+     style="top:49%;left:18%;width:17%;height:3.5%;"></a>
+
+  <!-- 5. Database Access â€” navy button x=43â€“61%, y=49â€“52% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/database-access-instructions-IqbNvIFkNj"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Database â€” Access Instructions"
+     style="top:49%;left:43%;width:18%;height:3.5%;"></a>
+
+  <!-- 4. VPN Access â€” blue button x=70â€“88%, y=49â€“52% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/vpn-access-setup-89kTtKYzeP"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="VPN â€” Access Setup"
+     style="top:49%;left:70%;width:18%;height:3.5%;"></a>
+
+  <!--
+    Row 3 â€” Systems & Tools info box  pixel-confirmed: y=66â€“69%, x=59â€“73%
+  -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/systems-tools-IQy0Vlvwdl"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Systems &amp; Tools"
+     style="top:66%;left:59%;width:15%;height:3.5%;"></a>
+
+  <!--
+    â”€â”€â”€ SECOND STEP â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+    Buttons  pixel-confirmed: y=88â€“92%
+  -->
+
+  <!-- 1. Development Plan â€” x=12â€“34%, y=88â€“92% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/development-plan-junior-level-ppFbF59OAg"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Development Plan | junior-level"
+     style="top:88%;left:12%;width:22%;height:4%;"></a>
+
+  <!-- 2. Software Testing Life Cycle â€” x=39â€“62%, y=88â€“92% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/testing-process-zJ31NaBjKz"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Software Testing Processes and Procedures"
+     style="top:88%;left:39%;width:23%;height:4%;"></a>
+
+  <!-- 3. Software Testing Best Practices â€” x=67â€“89%, y=88â€“92% -->
+  <a class="hotspot"
+     href="https://wiki.lean.sa/doc/qa-guidelines-njvRhYWHpA"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Software Testing Best Practices &amp; Standards"
+     style="top:88%;left:67%;width:22%;height:4%;"></a>
+
+</div>
+</body>
+</html>
+
